@@ -21,13 +21,13 @@ count = 0
 
 def fibonacci(num1, num2):
     global count
-    if (num1 == 0 or num1 < 0) and (num2 == 0 or num2 < 0):
+    if (num1 == 0 or num1 < 0) or (num2 == 0 or num2 < 0):
           return "Both numbers can't be less than 0 or a nagative number"
 
+    
     if count <= 19:
-
         Fibonacci = num1 + num2
-        print(Fibonacci)
+        # print(Fibonacci)
         count += 1
         num1 = num2 
         num2 = Fibonacci
@@ -35,5 +35,4 @@ def fibonacci(num1, num2):
     else:
         return 
 
-print(fibonacci(1,0))       
-    
+print(fibonacci(0,0))
